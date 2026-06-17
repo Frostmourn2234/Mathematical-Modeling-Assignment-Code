@@ -1,0 +1,19 @@
+# IDE
+.idea/
+
+# Claude config
+.claude/
+
+# Documents (keep only code and images)
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.md
+
+# Temp files
+~$*
+
+# Python
+__pycache__/
+*.pyc
